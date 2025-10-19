@@ -1,0 +1,3 @@
+.env
+*.key
+config.ini  # If you use a config file
